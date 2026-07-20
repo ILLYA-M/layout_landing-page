@@ -1,0 +1,208 @@
+<!-- #region head -->
+<!doctype html>
+<html lang="en" class="page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Bike</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="/layout_landing-page/assets/favicon-CNVvhNIu.png">
+    <link rel="apple-touch-icon" href="">
+    <script src="src\scripts\main.js" defer></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-DE9APuca.css">
+  </head>
+ <!-- #endregion -->
+
+  <body class="page__body">
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a href="#" class="top-bar__logo">
+              <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAByCAYAAABX9HZeAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAADs9JREFUeAHt3eGR3DYSBeC3V/5/ysBUBJYiMBWBpQg0isByBEtHYF8EoiOwHIF4EWgVwVIRWBcBD72DlUer0e4M+RoEiPdVsVxXd/JpObNoAN1oXEBEijZN06PwjyfheRn/2YTnUfyvP4XnKj5/XVxcDBARke0KQeF1eP6eTvc+PA1ERGRbbHAPz7tpvg4iIrINMShcT8t1EBGR8i1cKdz1GiIiUq4wkO8mLstPPILIgX9BREryM7geOfw7pXAKDCKFmPbVRE/A9xwiBxQYRMrhERQ8/71SKAUGkXK45QLCauR7iETfWTILPq4uLi6uUIC4RG/h4214D58gZ3H+TJYa4z+vavpsw2diKwvW6iLJ+BD+zrZN5hFQx/tOkTv+/ybxXXjewMcQnmcoQwu/93Adnv9CztXA7zOhCQPAYcsJ+5xtwBvhwy0Ihb/zxxP+Zz+FpwNHh/07cxMH5z/BN+Lhsc0S+i0K5bmV1IYPpkUZLiEyj80K2/DYeQAbhK6n/TmDlxO/9cQAHwM2Jr773+DjmWPwz4J3jiH7Mrg4q2ggwtOGp8c+SLxhBYi4bTWAr8eGxHMZ7+Dze/1660HBeAeGtoDDMy8h4meHfYDowPEruGyv/A9sSwefoNCFd/UfVMA7MGR9eCbO5FTDLSlcTvv+Rg0WiAlP5kD+CzYkBmCPMceKSNhBOVspylVz7sWi3IKk1ITnfdy+XMJ+pxiJW5sBv8VGxKopj9/pMTyvUJEUgeFRxknoFiJp2Sr6T0tOY6aYa7CqmN8xj/353ZZmwHEl5laBVFvJeaoDbtnNzOP5jQYi6+jjDHcWG6jCY9tALU5PSNvgZsHk6QbzChYUGvDtakg23/Ud0rgpXc3sWkElnWVttnJ4umQ2Gv6snZ14dnAg8Ad8eQjN/t0j/rnac3Mz3/CzW7BjHbw71MX3W51UgcHY4ZgBGYgztRYi62qwP8T3AgvFWW2PysT7JDySzb/XlGy+K2WvpF1GpatqMyy5eF7QQdCsOB5iu4rbdNVKGRgsKKy+fRO/TDuI5EPVcWeKv8fvwDeCsIIrXeruqjusr4VIXko4CJob24JrwHVT7VVjsvmu1IHhSQbLZs3OJEcqhjhRPMTWgq9TUNhLmXy+ZQPzgBXEoNRAamMVOXMPWjbYV7y08L3Qpg1PFe0Wlohl5h6Tu5zbXbAONJ5sjcBws2xeqWxu9aRz+NntS92BawjvM1mL81jV9R5cO8fa+k8Lyg7tz938veK+tn1+O/CdHHSsMR/x7+D53qkck825t7u4Sl02u9YNbskH6Iz6ItmshB0UU+9Rsz+/Ihq52TZDeKw1Qge+RnmGbzvomMp+RyMqa3dxirUCw+sVfgmyyC3ElVIPvpTBtgVXh4LE2eXcdhT3+TfkW2yl0IBrRIXtLk6xVmBYo3S1RT7+Al+LBBxaiYzweR+uYp27BpQEYrJ5B74XSjYft1ZgMMm2dXLrixRbgwzgSnVj3k/gGgqesXmsGuRA/E57rPZfl3In/RrWDAwpr/7MsRTQI9nFHrS/4JSnKbntwAeIm/h987j3u5oLd+ZaMzAY9wE7175IcdUwgsu77UgLrr7wpTx7xvk/yCGP6zmvau6BdKq1A8PzBEnonPsi9eDyzt2wl/Q95NYnJUH/ETumNuAaoXYXJ1k7MLhe/VlAXySP0lWX3I3D4cBhAy2NG/Bovzty6piqdhdnWDswmLknUk/RImNxhshOYFru5nvwsVciPcrXgOct5Hbr1+MQ2ysFhdPlEBg8r/4soS+SRxJsB6K43cdciRRxoO0EzGBZXMkum+P1nJu62zqFHAKDoQ/gpfRFiquGAVzsVZgFBWYuqEPhYgl0C45Bs9kbHtdzVn3hzly5BAaP0tWSLuNhf3HZqzDmzNgCYdG5hYOeSSwdKhcPsbGbFI4ouxx6NbkEBkOrwc+oL9JJnA68UQaug7uEWd6WPDuOiVFrINiAo6/1XuFb8Z2ydw1GqN3FbOzuqvYhzN1ysBr8X0kfZIl3LtieewueJ6QutuyVVzEzuBgUTRueH7DP3TC31EZUPqN1WH3d2lK7iy68pxG+hsO8HzswDJg/U7+twWckY1vMN8anRVqWHLNqDNbAw3qfzJXXWgfabKtyQl6qL588uJ6TfZZpa+0uWqTxOTCwt5KWDkI7LEToizRgBU6lq4sGdYcEfg8xqqnf8+iYqnYXBNTAEPfKl2xdMK7+XJooXXNpzz7wtjSpz0w6j7XvpUcj9kGh9gNtO/DzgIMqkDg8ks9LZ72z9xsJfZFWLRt0uqthVlLf4dR4BxnC81RB4UYDrhG6cIfGIzAsXcYtuY1saaK0x/rYB53mNtZrwbOVA21zDeFp7fpVVcm40NYcGT0wkA5snT3AE2a4n3IYvBxKVy0o/IjzMauR2LmTEtz+HtwGBG2j+XmloMDldY5h6T7fnKs/WyyT05F59j7pWSehY5BlHjaqsd3DiP136iPE05XaXfC5BAZCEtqCwrl740trobOpZHC4q+Hc7TlmXXnpdy7MZYHVVkrX4d2/D0+Ol0VtwZN4alqIPE8+L90+2J36PySUVY4ZJgR7cJ2zNdSCR1Ui+yDRh+/pdcJbC2tyGd4ru8Kpap6BYen2wTmllkv3wzvkh126etJ20sS9H1vN4b7UhOedZrgu3hycVJeF3AJDnIEPWObB5TepL1J2iUGHA2+nNtZj3hvdQY65jNtL7BO/NbN3+U7vlMO7id7SpNApV38u3Q/PeQ+cXSV178qK3HxQB9ruZ9tLNQ9kHmW7DXzuc6iOd2CwgW1pEvqhbaIWy/TIVAxYA3geSkK34OkgD/G6rawEthoewGff8VrfKQ27id4XbDskfEg9ll0cY3/2aAKTsB9ewqzWfvYWHA811mNVI+V2oM22NZdsy9l7a7D/HJhlvMYOIH4I76vGsx4vwG1hfsvK3T9u6J324FYpHvPh8D+4BobIktBLAsPN3ngs4bxraQlgj8zZzx1+/gG84GBbRV8FBnLDvNzqymmHFw/aRO/A85t9xrW1yogTRwsOHh1Wt/ROk9/Z4X5RD+kk71czWUJfJFNKmwbm3/Nb1V7MOvvNdre07b3wWE+ex+DO4qrc/ogDt1dJ85+qVJon1Q1uS2eQbQwEh5aWqJZUSmnvj5msO1Z5xEo6V3GgLf6Mz8D7XDyuty1C3PLx2PZpsA8OqlQ6U6rAsDQJbT7PaEmdP3sUwqF09YvGejFXw/rlqeZAWwwOzI6eJd48SBHe5S/Y54LYak7wz5YkMJAa6x0OZi2WKbHbJ/PA293GeqxtpOoOtMU+PQM42spnt5ZvGMG306HC86RaMZil+863FTVm6cxqQGFicGUmdW8KAuLqqwVHjzoxZ7rMA4ZFcViBHVLbjDMkCwyExnrmOal6ptTtDnYS+jDYLlXznQsfwMMuhy1KHCd+gQ+1zThRyhWDWbpP3mL5fuFVqdsdDnc1WAJ/B44O9RrB06Jyjslotc04UerAwChjXDqjKv3QC3O104FzdmFEnXcueNCgtWffc49kdAO1zXhQ0sBASkIvVXT/HtKWHNtQ+ZWVP4BHgQGfxwpLRnt8r9Q24wGpVwxmzf39rdTY57bqqf3OBWZeQIEhir+rL+DD2ma8hhyVPDCsPOPtsQ3suxqWqOJA27eQO9KaEfJZHC86+PjtyMFZwTorBrPGjHczbaAdDrwt0aNuVjrNnOXXvCV3VPi+24qUWap9SG0zjlgrMKyRqOywLTmUhg5bCbZzxENTO3ApMBxn5xtG8DVQ24yvrBIYSLe7nWtTA5jDXQ1z9KiQbT+ExzqCerSw8KjEKV5cJTN7Ux1S24w7UrTd/hZbGrZI4+1G98GZdzWcq6QDbY8I2wU2eHyPfT6hhZ8BcpT9DofP0VYOHuWmu3iHQwdZNTDYoNIhTRVGjw1yuKvhHB3KYYP6NcrAPEW9OdabKm7hdeC7jHc4DMiL/Z4jpbVyDLdLwx7+bGa75cNXXkm5+9hnV21uwVF1TQjniMnoAT6UjMaKgSFKMWAP2DZGS/NzbXVrbm095FRenVjVNgMrBwaH3j/HbPrw1Uqlq7UfaPNQcxPCszmfjG5QeduMtVcMxnMrpJalecoDb1UfaHOkU7hncr4WtOq2GTkEBs+tkB4VcLir4T49hO33jefB3Dh2YjXVts1YPTA4Ntb7VNnSPMXPupnT4xkZ47WWMlN8fwN8XNbYNiOHFYNhtOO+a41qndUkytd0EKYR+0NbspzXyWhLQldXqZRFYHBqrNejPp5JYSVHuWx//JnyNRzOnVgbVNY2I5cVg2HuE1a55eHcuTaXpn1b0ENBgS4mo7225apqm5FTYGBuJ3Wol9cAruTocjcllmEAe1X5xUZunJPRu3jqevOyCQzkJHTNCVKP0lWVqC5jn0cXnsfW0gHizetaUGPJ6BYbl9OKwTD2yKsexJxajehA2zwD9ucTLCD8qlVCGs6H38zmk9FrNtH7SmwKZx/mkiRPD3kOHvXvOd2I/Ux1wL5tyEfIKmInVgsO78B32zbj6VaDvQWGHnmx5NGPmImUdLbl/giOpF+c8GXdYV9FwdJhHSPyDvL2uY7xn9YRdUw4SDC3Ss8JXvZz9uBw7yIbJ5pWxjp7PHnAS3w7N8ocQ5K7gGxK+EWw9tINOGywewwRqUpuOQZZYEOrBRFZkVYMG6LVgogwaMWwEbGErgGPyipFREpml9NPXA1ERKRMNohPXG8gIiLlsoF84mogIiJlmvirBY8DQSJSECWfy3cJrh4iUjWVqxYsbvlcg0clqiKiFUPh2KuFDiIiUqaYW7ieeJgrDxEpmFYM5bIOqg14BoiIQDmGYk3c9hfmsdpri4jRiqFAE79Znm5oExEpGTm3YJ5ARETKZKuFiUsH2kRESjbxVwsvISIiZQqDeDtxqURVRKRkE7+1tlYLIiKlCoP4k4nr70ldVEXkCJWrluNncL1ViaqIHKMDbgWY+M3yjA60ichRWjGUgd5aW0FBRKRQE/8iHvMjRESkTBP/2k6VqIqIlGrarxb+nrhUoioi91KOIW+78DwCj93Q9gdERO7xf08eEGN7BgDHAAAAAElFTkSuQmCC" alt="Bike Logo">
+            </a>
+            <div class="top-bar__icons">
+              <div class="phone">
+                <a href="tel:+12345555555" class="icon icon--phone"></a>
+
+                <a href="tel:+12345555555" class="phone__number">
+                   +1 234 555-55-55
+                </a>
+              </div>
+              <a href="#menu" class="icon icon--menu"></a>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <h1 class="header__title">Take the Streets</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+    <aside class="menu page__menu" id="menu">
+      <div class="container">
+        <div class="top-bar menu__top">
+          <a href="# " class="top-bar__logo-link">
+            <img src="/layout_landing-page/assets/MyBiKE-Bm5-h4WK.png" alt="Bike Logo" class="top-bar__logo">
+          </a>
+          <a href="#" class="icon icon--close">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAq9JREFUeAHtm1Fu2kAQhsfF7/DIA6D0Fn1reoJyg6QniHoTeoImJ2h6g+QG7QlKsRE8Bl4xIjMokUgUWO/s7swqmu/FFrbA/rwee/9dAAzDMAzDMAzDMAwjMwoIYDAYnBdF8XW32z2UZXkzRSADzpDtdntF603T3C8Wi1tgwhY0Go0mKObqxZcVxeVsNrsBRYbD4SUufr76eFJV1XdgwBKEBzHGxa83v1BR0hE5e/Bifqnr+g48+QA8Ph/bgAdyja3rAoQ5JYegUgAMuIJOIi3JJYegOgkMWII2m80P1z5SktrIIbBYs257lqDlcjnFxTfXfqkltZVDdfHpmL3pAJP1ev2n2+3+x9WxY9dxr9ebrlarvxARHzkhDw22IEJLkpQcIkgQIS1JUg4RLIiQkiQth4giiEgtSUMOEU0QkUqSlhwiqiAitiRNOUR0QUQsSdpyiCSCiFBJOcghkgkiuJJykbP/DRDA54Sxe1JAJnL2vwNCtJXUBsnMKektdojH7XYS6UBOTBARKkkjrRQVRHAlaUW54oIIX0maOXeSyPU9odKCGE+0JKFbG8QFBTzuVSSJCorwLiQuSUxQxBdFUUkiRdqnqwEZjJYckrwF+XY8tUdLXpNUELdXnpOkZIJCI4tcJCURFCvPyUFSdEGxwy5tSVEFpUoCNSVFE5Q6JtWSFEWQVIasISlYkHTALi0pSJDW6IOkJLYg7aEZKUmsUY2necj/XPtJJIFtL1Sn0/nImcfN6qw2TePsKErFpFVVXUOLDu7zxHJfWILw5HuO7aIZcltJHFiCMG74fWybVsDukoQt6A4YsIo0FsgpFkhqRZ8OP9f+K8KJwj2Zz+fOqctvETT0jAWSZq+f0zrNneZOtY1Nv98/K8vygkoBtvbbuq7vwTAMwzAMwzAMwzDeC48+KDbZVp+jXgAAAABJRU5ErkJggg==" alt="icon-close">
+          </a>
+        </div>
+        <div class="menu__bottom">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__item"><a class="nav__link" href="#">Home</a></li>
+              <li class="nav__item"><a class="nav__link" href="#about">About</a></li>
+              <li class="nav__item"><a class="nav__link" href="#compare-bikes">Compare Bikes</a></li>
+              <li class="nav__item"><a class="nav__link" href="#details">The Details</a></li>
+              <li class="nav__item"><a class="nav__link" href="#contacts">Contact Us</a></li>
+            </ul>
+          </nav>
+          <a href="tel:+12345555555" class="menu__phone__call">+1 234 5555-55-55</a>
+          <a href="tel:+12345555555" class="menu__book__a__test__ride">Book a Test Ride</a>
+        </div>
+      </div>
+    </aside>
+
+
+    <main class="main">
+      <div class="container">
+        <div class="main__content">
+          <section class="move-free" id="about">
+            <h2 class="move-free__title section-title">Move Free</h2>
+            <p class="move-free__text section-title-p">Shift your ride, not gears. Find the fastest way to move in the city as the bike adapts intuitively to power the speed you need.</p>
+          </section>
+          <section class="compare-bikes" id="compare-bikes">
+            <h2 class="compare-bikes__title section-title">Compare bikes</h2>
+
+            <div class="compare-bikes__products">
+              <article class="product">
+                <img class="product__photo" src="/layout_landing-page/assets/green_moto-1aV1JmD_.png" alt="green_moto">
+                <h3 class="product__category">Sporty 4</h3>
+                <p class="product__title">The iconic frame brought to a new performance height as a sporty, active ride.</p>
+                <p class="product__price">$ 2 590</p>
+              </article>
+
+              <article class="product">
+                <img class="product__photo" src="/layout_landing-page/assets/beige_moto-BA6vibnN.png" alt="beige_moto">
+                <h3 class="product__category">Ride in town ST</h3>
+                <p class="product__title">An open frame for an upright riding position as the most comfortable ride in town.</p>
+                <p  class="product__price"> $ 2 590</p>
+              </article>
+
+              <article class="product">
+                <img class="product__photo" src="/layout_landing-page/assets/white_moto-C399LjuW.png" alt="white_moto">
+                <h3 class="product__category">Agile ride 3</h3>
+                <p class="product__title">The lightweight frame that has earned its street tread as a sleek, agile ride.</p>
+                <p  class="product__price">$ 2 090</p>
+              </article>
+            </div>
+
+          </section>
+
+          <section class="categories">
+            <h2 class="section-title">The Details</h2>
+
+            <div class="categories__wrapper">
+              <article class="category">
+                <div class="category__photos">
+                  <a href="#" class="category__link category__link--wide">
+                    <img class="category__photo" src="/layout_landing-page/assets/1-mobile-fuG15nU5.png" alt="Auto Unlock">
+                  </a>
+
+                  <a href="#" class="category__link category__link--square">
+                    <img class="category__photo" src="/layout_landing-page/assets/2-mobile-CWme9kjy.png" alt="Auto Unlock detail">
+                  </a>
+                </div>
+
+                <h3 class="category__title">Auto Unlock</h3>
+                <p class="category__text">The app senses when you're nearby to unlock automatically. GPS tracking so you know where your bike is and can track it anytime.</p>
+
+
+
+                <div class="category__photos">
+                  <a href="#" class="category__link category__link--wide">
+                    <img class="category__photo" src="/layout_landing-page/assets/3-mobile-B_i1DZiw.png" alt="Range and integrated lights">
+                  </a>
+
+                  <a href="#" class="category__link category__link--square">
+                    <img class="category__photo" src="/layout_landing-page/assets/4-mobile-Cfi7qLlk.png" alt="Range and integrated lights detail">
+                  </a>
+                </div>
+
+                <h3 class="category__title">Range & Integrated lights</h3>
+                <p class="category__text">The removable battery has up to 70km battery autonomy and weighs only 2.4 kg. Lights integrated into the frame give you always-on visibility day and night.</p>
+
+
+
+                <div class="category__photos">
+                  <a href="#" class="category__link category__link--wide">
+                    <img class="category__photo" src="/layout_landing-page/assets/5-mobile-ds5czreC.png" alt="Hydraulic disc brakes">
+                  </a>
+
+                  <a href="#" class="category__link category__link--square">
+                    <img class="category__photo" src="/layout_landing-page/assets/6-mobile-gZ9BYapJ.png" alt="Hydraulic disc brakes detail">
+                  </a>
+                </div>
+
+                <h3 class="category__title">Hydraulic disc brakes & Lightweight</h3>
+                <p class="category__text">Brakes with total stopping power the second you make contact. The removable battery has up to 70km battery autonomy and weighs only 2.4 kg. Lights integrated into the frame give you always-on visibility day and night.</p>
+                <div class="category__button">
+                  <a href="#" class="button">Explore</a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+
+          <section class="contact-us" id="contacts">
+            <div class="contact-us__title-container">
+              <h2 class="contact-us__title section-title">Contact us</h2>
+            </div>
+
+            <form class="contact-us__form">
+              <input class="contact-us__name contact-us__text-style" type="text" id="name" placeholder="Name" required>
+              <input class="contact-us__email contact-us__text-style" type="email" id="email" placeholder="Email" required>
+              <textarea class="contact-us__message contact-us__text-style" name="message" id="message" placeholder="Message" required></textarea>
+              <div class="contact-us__button">
+                <button type="submit" class="button">Send</button>
+              </div>
+            </form>
+
+            <div class="contact-us__text">
+              <div>
+                <h4 class="contact-us__mini-title">Phone</h4>
+                <a href="tel:+12345555555" class="contact-us__mini-text">+1 234 555-55-55</a>
+              </div>
+
+              <div>
+                <h4 class="contact-us__mini-title">Email</h4>
+                <a href="mailto:hello@miami.com"  class="contact-us__mini-text">hello@miami.com</a>
+              </div>
+
+              <div>
+                <h4 class="contact-us__mini-title">Address</h4>
+                <a href="https://maps.app.goo.gl/mdmUF4cSxwQj8PtVA"  class="contact-us__mini-text">400 first ave. <br>
+                    suite 700 <br>
+                    Minneapolis, MN 55401
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="footer"></footer>
+
+    </main>
+
+
+  </body>
+</html>
